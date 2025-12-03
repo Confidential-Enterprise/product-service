@@ -1,0 +1,13 @@
+HELP.md
+target/
+build/
+.mvn/
+.idea/
+*.iml
+*.jar
+*.war
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.env
